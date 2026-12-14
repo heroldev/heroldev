@@ -1,5 +1,5 @@
 ## hi there!
-I'm Andrew (he/him), a software engineer and aspiring typographer.
+I'm Andrew (he/him), a software engineer by day and coder/designer/typographer by night.
 
 to check out a list of personal projects, click my website below!
 ### more about me (on the web):
